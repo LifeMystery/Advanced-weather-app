@@ -1,3 +1,5 @@
 1. boilerplate to start the project
 2. integrate tailwindcss (look for it in the tailwindcss website)
 3. tanstack query (look for it in the tanstack query website) npm i @tanstack/react-query (this is a data fetching)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+4. create a .env.local to store my api key for weather
